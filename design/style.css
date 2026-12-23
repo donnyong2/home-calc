@@ -55,3 +55,12 @@ details.more{border:1.5px solid #8B907F}details.more summary{font-size:16px;font
 .speech-body strong{font-size:17px}
 .check-row{font-size:15.5px;font-weight:500}.check-row small{font-size:14px}
 @media(max-width:480px){.grid-2 .input-wrap{padding:0 9px}.grid-2 .input-wrap input::placeholder{font-size:13px;letter-spacing:-.04em}.grid-2 .unit{font-size:14px;margin-left:3px}}
+/* 블록 안 글씨는 모두 고딕, 선은 모두 곧게 */
+.tab-btn,.card-title,.sub-title,.cmp-table th,.mini-table th,.stamp,.wrap .price-show{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-weight:800;letter-spacing:-.02em}
+.card-title{font-size:22px}.sub-title{font-size:18px}.cmp-table th,.mini-table th{font-weight:700;font-size:14.5px}
+.tab-btn{font-size:16.5px;font-weight:700}
+.card,.result-box,.tab-btn,.seg button,.quick-row button,.cmp-pick,.mini-table .cmp-pick,.input-wrap,.tile,.speech,.info-box,.saved-line,details.more,.stamp,.bind-badge,.pill{border-radius:4px}
+.hint,.note,.src-list,.cmp-cond,.receipt-list li .r-main small{font-size:15px;color:#3C4338}
+.tile .sub,.field>label small{font-size:14px;color:#3C4338}
+.seg button,.seg-3 button,.seg-4 button,.quick-row button{font-size:16px}
+@media(max-width:480px){.tab-btn{font-size:16px}.seg button,.seg-3 button,.seg-4 button{font-size:15.5px;letter-spacing:-.03em}}
