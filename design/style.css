@@ -3,7 +3,7 @@
 html{background:#FFF6CC}
 body{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:#1F241D;background:#FFF6CC url(grain.png)}
 :focus-visible{outline:3px solid #D8402F;outline-offset:2px}
-.brand{display:flex;align-items:center;gap:8px;margin:0 0 10px}.brand img{height:26px;width:auto;margin:0}.brand span{font:400 19px/1 Jua,sans-serif;margin-left:2px}
+.brand{display:flex;align-items:center;gap:8px;margin:0 0 10px}.brand img{height:26px;width:auto;margin:0}.brand .nm{height:34px;margin:4px 0 0 2px}
 .title{display:block;height:42px;width:auto;max-width:100%}
 :root{--bg:#FFF6CC;--surface:#FFF;--surface-soft:#F6F7F0;--surface-yellow:#FFF1AE;--ink:#1F241D;--ink-muted:#50584B;--green:#9ED382;--green-deep:#2E6F24;--yellow:#FFD84D;--accent:#D8402F;--border:#1F241D;--soft:#C9CBBE;--line:#1f241d26;--shadow:none;--shadow-sm:none;--tab-active-bg:#9ED382;--tab-active-ink:#1F241D}
 body{font-size:16px;line-height:1.55;padding-top:18px}
