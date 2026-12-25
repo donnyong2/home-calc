@@ -130,7 +130,7 @@ footer{padding:32px 0 48px;color:var(--sub);font-size:14px}
 <div id="fs" style="margin-top:14px"></div>
 <div class="net"><span>순자산 <small class="note" style="margin:0" id="netn"></small></span><b id="net">0원</b></div>
 <button class="btn">내 티어 보기</button>
-<p class="note mut tiny">금액은 저장하거나 보내지 않아요.<span id="stn" hidden> 나이대, 가족 수, 티어만 이름 없이 모아요.</span></p>
+<p class="note mut tiny">금액은 저장하거나 보내지 않아요.</p>
 </form>
 <div class="res" id="res" tabindex="-1" aria-label="결과">
 <div class="sw" id="sw"><button type="button" data-g="age" aria-pressed="true">또래</button><button type="button" data-g="fam" aria-pressed="false">같은 가족 수</button><button type="button" data-g="all" aria-pressed="false">전체 가구</button></div>
@@ -148,6 +148,7 @@ footer{padding:32px 0 48px;color:var(--sub);font-size:14px}
 <div><h3>점수와 티어는 어떻게 정하나요</h3><p>점수는 나보다 순자산이 적은 가구가 100가구 중 몇 가구인지예요. 63점이면 63가구보다 많다는 뜻이에요. 티어 이름과 나누는 점수는 이 사이트가 정했고, 공식 등급이 아니에요.</p></div>
 <div><h3>공표된 값과 추정한 값</h3><ul><li>전체 비교는 공표된 10분위 경계값과 순자산 구간별 가구 비율을 그대로 써요. 그 사이 금액은 비례로 채웠어요.</li><li>또래 비교는 추정이에요. 한 살 단위 통계는 발표되지 않아서, 연령대별 중앙값과 평균을 각 연령대의 가구주 평균 나이(27, 35, 44, 55, 71, 74세)에 놓고 그 사이를 이었어요. 27세보다 어리면 27세, 74세보다 많으면 74세 값을 써요.</li><li>같은 가족 수 비교도 추정이에요. 부부만 따로 나온 통계가 없어서 2인 가구 전체와 비교해요. 나이와 가족 수를 함께 나눈 표도 없어서 두 비교를 따로 보여드려요.</li><li>발표된 표에는 중앙값과 평균만 있어서, 순위는 전체 분포의 모양을 두 값에 맞춰 계산했어요.</li><li>상위 10% 안쪽의 세부 순위도 상위 10%가 차지하는 비중(47.0%)으로 추정했어요.</li></ul></div>
 <div><h3>추정이 얼마나 맞나요</h3><p>연령대별 추정을 가구 비율대로 다시 합쳐 공표된 전체 분포 18개 지점과 비교했더니, 차이가 가장 큰 곳이 0.7%포인트였어요. 가족 수별 추정은 3.6%포인트로 더 커요. 연령대 하나하나의 오차는 이보다 클 수 있고, 20대 이하는 전체 가구의 4%뿐이라 특히 참고로만 봐주세요.</p></div>
+<div id="stn" hidden><h3>이용 통계</h3><p>어떤 티어가 많이 나오는지 보려고 나이대, 가족 수, 티어만 이름 없이 모아요. 금액과 정확한 나이는 모으지 않아요.</p></div>
 </div></div></div></section>
 </main>
 <footer><div class="w">표본조사를 바탕으로 한 참고용 결과이며 금융 조언이 아니에요. 또래 점수에는 가족 수, 사는 지역, 소득이 반영되지 않아요.</div></footer>
