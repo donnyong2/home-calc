@@ -187,7 +187,7 @@ const rank=(g,x)=>x<=0?cdf(x):cdf(MED*(x/g.med)**(1/g.k));
 const need=(g,p)=>g.med*(quant(p)/MED)**g.k;
 /* ---------- 익명 통계 ----------
    주소가 비어 있으면 아무것도 보내지 않아요. 금액, 정확한 나이, 점수는 보내지 않아요 (stats/Code.gs) */
-const STAT='';
+const STAT='https://script.google.com/macros/s/AKfycbwuXDGLoVu_VTXgwuS-zUlBXd5Rt5ikoy_Tmh7yrtBnR24hfTtozQbUp-7MuEi6wIbA/exec';
 function tally(){if(!STAT)return;let n=1;try{n=localStorage.getItem('tier-done')?0:1;localStorage.setItem('tier-done','1')}catch{}
   fetch(STAT,{method:'POST',mode:'no-cors',keepalive:true,credentials:'omit',headers:{'Content-Type':'text/plain'},body:JSON.stringify({a:band(st.age).n,f:FAM[st.fam].b,t:tierOf(score(atAge(st.age),net()))[0],n})}).catch(()=>{})}
 /* ---------- 티어 ---------- */
