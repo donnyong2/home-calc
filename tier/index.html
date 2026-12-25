@@ -251,7 +251,7 @@ function card(){
   [[960,60,'#FFF3A8',620],[60,520,'#9FDB70',700],[1020,1150,'#8FDCA0',640],[W/2,480,t[2],560]].forEach(([a,b,c,d])=>{q=x.createRadialGradient(a,b,0,a,b,d);q.addColorStop(0,c+(c===t[2]?'66':'dd'));q.addColorStop(1,c+'00');x.fillStyle=q;x.fillRect(0,0,W,H)});
   x.fillStyle='#ffffff66';x.strokeStyle='#ffffffcc';x.lineWidth=2;x.beginPath();x.roundRect(48,48,W-96,H-96,56);x.fill();x.stroke();
   x.translate(0,24);[[14,86],[31,112],[50,125],[69,112],[86,86]].forEach(([a,w])=>{const r=a*Math.PI/180,u=W/2+Math.sin(r)*270,v=505-Math.cos(r)*270;q=x.createRadialGradient(u-w*.14,v-w*.24,1,u,v,w/2);q.addColorStop(0,'#F3FFE2');q.addColorStop(.5,'#A5DD79');q.addColorStop(1,'#5FB04A');x.fillStyle=q;x.beginPath();x.arc(u,v,w/2,0,7);x.fill()});
-  x.translate(0,-24);const mf=$('#mf'),mn=$('#mn'),nw=46*3160/1100;x.drawImage(mf,W/2-(nw+58)/2,74,46,46);x.drawImage(mn,W/2-(nw+58)/2+58,74,nw,46);
+  x.translate(0,-24);T(st.g==='age'?'나는 또래 중 몇 번째일까?':'나는 몇 번째일까?',112,32,600,'#3F5A45');
   T(st.g==='all'?'전체 가구와 비교한 내 자산 티어':st.g==='fam'?`${g.n}와 비교한 내 자산 티어`:`${g.band} 또래와 비교한 내 자산 티어`,182,45,700,'#12291A');x.translate(0,24);
   const hi=mix(t[2],'#ffffff',.82),lo=mix(t[2],'#0b2412',.18);q=x.createConicGradient(-1.2,W/2,505);
   [[0,hi],[.09,t[2]],[.21,lo],[.31,t[2]],[.41,hi],[.5,t[2]],[.63,lo],[.75,t[2]],[.84,hi],[.92,t[2]],[1,hi]].forEach(a=>q.addColorStop(...a));
