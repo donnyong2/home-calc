@@ -256,9 +256,9 @@ function card(){
   q=x.createRadialGradient(W/2-90,315,10,W/2-60,355,330);q.addColorStop(0,'#ffffffee');q.addColorStop(1,'#ffffff00');x.fillStyle=q;x.beginPath();x.arc(W/2,505,236,0,7);x.fill();
   T(String(s),565,200,900,'#12291A');T('100점 만점',635,34,600,'#3F5A45');
   T(t[0],905,104,800,'#12291A');T(s?`100가구 중 ${s}가구보다 많아요`:'이제 시작하는 단계예요',975,42,600,'#3F5A45');
-  for(let i=0;i<100;i++){x.fillStyle=i<s?mix(t[2],'#12291a',.22):i===s?'#12291A':'#12291a24';const h=i===s?104:62;x.fillRect(90+i*9,1125-h,6,h)}
-  insta(x,W/2,1214);
-  T('2026년 가계금융복지조사(국가데이터처·한국은행·금융감독원) 기준',1322,29,400,'#3F5A45');T(st.g==='all'?'순자산 기준, 참고용':'순자산 기준, 순위는 추정치',1362,29,400,'#3F5A45');
+  for(let i=0;i<100;i++){x.fillStyle=i<s?mix(t[2],'#12291a',.22):i===s?'#12291A':'#12291a24';const h=i===s?104:62;x.fillRect(90+i*9,1140-h,6,h)}
+  x.save();x.translate(W/2,1338);x.scale(.5,.5);insta(x,0,0);x.restore();
+  T('2026년 가계금융복지조사(국가데이터처·한국은행·금융감독원) 기준',1223,29,400,'#3F5A45');T(st.g==='all'?'순자산 기준, 참고용':'순자산 기준, 순위는 추정치',1263,29,400,'#3F5A45');
   return c}
 $('#share').onclick=async()=>{await document.fonts.load('800 40px WS');card().toBlob(async b=>{const f=new File([b],'자산티어.png',{type:'image/png'});
   if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(e){if(e.name==='AbortError')return}
