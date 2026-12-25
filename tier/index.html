@@ -246,8 +246,9 @@ function card(){
   let q=x.createLinearGradient(0,0,W,H);q.addColorStop(0,'#E9F9CF');q.addColorStop(.6,'#BDE8A3');q.addColorStop(1,'#D8F4CB');x.fillStyle=q;x.fillRect(0,0,W,H);
   [[960,60,'#FFF3A8',620],[60,520,'#9FDB70',700],[1020,1150,'#8FDCA0',640],[W/2,480,t[2],560]].forEach(([a,b,c,d])=>{q=x.createRadialGradient(a,b,0,a,b,d);q.addColorStop(0,c+(c===t[2]?'66':'dd'));q.addColorStop(1,c+'00');x.fillStyle=q;x.fillRect(0,0,W,H)});
   x.fillStyle='#ffffff66';x.strokeStyle='#ffffffcc';x.lineWidth=2;x.beginPath();x.roundRect(48,48,W-96,H-96,56);x.fill();x.stroke();
-  [[14,86],[31,112],[50,125],[69,112],[86,86]].forEach(([a,w])=>{const r=a*Math.PI/180,u=W/2+Math.sin(r)*270,v=505-Math.cos(r)*270;q=x.createRadialGradient(u-w*.14,v-w*.24,1,u,v,w/2);q.addColorStop(0,'#F3FFE2');q.addColorStop(.5,'#A5DD79');q.addColorStop(1,'#5FB04A');x.fillStyle=q;x.beginPath();x.arc(u,v,w/2,0,7);x.fill()});
-  T(st.g==='all'?'전체 가구와 비교한 내 자산 티어':st.g==='fam'?`${g.n}와 비교한 내 자산 티어`:`${g.band} 또래와 비교한 내 자산 티어`,152,60,800,'#12291A');
+  x.translate(0,24);[[14,86],[31,112],[50,125],[69,112],[86,86]].forEach(([a,w])=>{const r=a*Math.PI/180,u=W/2+Math.sin(r)*270,v=505-Math.cos(r)*270;q=x.createRadialGradient(u-w*.14,v-w*.24,1,u,v,w/2);q.addColorStop(0,'#F3FFE2');q.addColorStop(.5,'#A5DD79');q.addColorStop(1,'#5FB04A');x.fillStyle=q;x.beginPath();x.arc(u,v,w/2,0,7);x.fill()});
+  x.translate(0,-24);const mf=$('#mf'),mn=$('#mn'),nw=46*3160/1100;x.drawImage(mf,W/2-(nw+58)/2,74,46,46);x.drawImage(mn,W/2-(nw+58)/2+58,74,nw,46);
+  T(st.g==='all'?'전체 가구와 비교한 내 자산 티어':st.g==='fam'?`${g.n}와 비교한 내 자산 티어`:`${g.band} 또래와 비교한 내 자산 티어`,182,45,700,'#12291A');x.translate(0,24);
   const hi=mix(t[2],'#ffffff',.82),lo=mix(t[2],'#0b2412',.18);q=x.createConicGradient(-1.2,W/2,505);
   [[0,hi],[.09,t[2]],[.21,lo],[.31,t[2]],[.41,hi],[.5,t[2]],[.63,lo],[.75,t[2]],[.84,hi],[.92,t[2]],[1,hi]].forEach(a=>q.addColorStop(...a));
   x.fillStyle=q;x.beginPath();x.arc(W/2,505,270,0,7);x.fill();
@@ -255,9 +256,9 @@ function card(){
   q=x.createRadialGradient(W/2-90,315,10,W/2-60,355,330);q.addColorStop(0,'#ffffffee');q.addColorStop(1,'#ffffff00');x.fillStyle=q;x.beginPath();x.arc(W/2,505,236,0,7);x.fill();
   T(String(s),565,200,900,'#12291A');T('100점 만점',635,34,600,'#3F5A45');
   T(t[0],905,104,800,'#12291A');T(s?`100가구 중 ${s}가구보다 많아요`:'이제 시작하는 단계예요',975,42,600,'#3F5A45');
-  for(let i=0;i<100;i++){x.fillStyle=i<s?mix(t[2],'#12291a',.22):i===s?'#12291A':'#12291a24';const h=i===s?104:62;x.fillRect(90+i*9,1140-h,6,h)}
-  x.save();x.translate(W/2,1338);x.scale(.5,.5);insta(x,0,0);x.restore();
-  T('2026년 가계금융복지조사(국가데이터처·한국은행·금융감독원) 기준',1223,29,400,'#3F5A45');T(st.g==='all'?'순자산 기준, 참고용':'순자산 기준, 순위는 추정치',1263,29,400,'#3F5A45');
+  for(let i=0;i<100;i++){x.fillStyle=i<s?mix(t[2],'#12291a',.22):i===s?'#12291A':'#12291a24';const h=i===s?104:62;x.fillRect(90+i*9,1136-h,6,h)}x.translate(0,-24);
+  x.save();x.translate(W/2,1342);x.scale(.5,.5);insta(x,0,0);x.restore();
+  T('2026년 가계금융복지조사(국가데이터처·한국은행·금융감독원) 기준',1232,29,400,'#3F5A45');T(st.g==='all'?'순자산 기준, 참고용':'순자산 기준, 순위는 추정치',1272,29,400,'#3F5A45');
   return c}
 $('#share').onclick=async()=>{await document.fonts.load('800 40px WS');card().toBlob(async b=>{const f=new File([b],'자산티어.png',{type:'image/png'});
   if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(e){if(e.name==='AbortError')return}
