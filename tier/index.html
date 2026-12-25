@@ -269,7 +269,7 @@ $('#share').onclick=async()=>{await document.fonts.load('800 40px WS');card().to
   if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(e){if(e.name==='AbortError')return}
   const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)})};
 /* ---------- 친구에게 보내기: 내 티어, 점수, 금액은 넣지 않음 ---------- */
-$('#send').onclick=async()=>{const url=location.origin+location.pathname+'?friend',text='또래 100가구 중 나는 몇 번째일까? 자산 티어 너도 해봐!';
+$('#send').onclick=async()=>{const url=location.origin+location.pathname+'?friend',text='또래 100가구 중 나는 몇 번째일까?✨ 자산 티어 너도 해봐!🏅';
   if(matchMedia('(pointer:coarse)').matches&&navigator.share)try{return await navigator.share({title:'자산 티어',text,url})}catch(e){if(e.name==='AbortError')return}
   const all=text+'\n'+url;let ok=true;try{await navigator.clipboard.writeText(all)}catch{const a=document.createElement('textarea');a.value=all;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}
   $('#sent').textContent=ok?'링크를 복사했어요. 카톡이나 DM에 붙여넣어 보내세요.':'복사하지 못했어요. 주소창의 링크를 복사해 보내주세요.'};
